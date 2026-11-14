@@ -7,6 +7,8 @@ config/cef_user_data
 config/citra*
 config/clash*
 config/Code*
+config/claude
+config/**/copilot*
 config/cagent
 config/dconf
 config/[d|D]ocker*

@@ -11,7 +11,6 @@ set -gx BUNDLE_USER_CACHE $XDG_CACHE_HOME/bundle
 set -gx BUNDLE_USER_PLUGIN $XDG_DATA_HOME/bundle
 set -gx CARGO_HOME $XDG_DATA_HOME/cargo
 set -gx CONDARC $XDG_CONFIG_HOME/conda/condarc
-set -gx COPILOT_HOME $XDG_CONFIG_HOME/copilot
 set -gx CUDA_CACHE_PATH $XDG_CACHE_HOME/nv
 set -gx DENO_INSTALL_ROOT $HOME/.local/bin
 set -gx DOCKER_CONFIG $XDG_CONFIG_HOME/docker
@@ -50,3 +49,9 @@ set -gx WAKATIME_HOME $XDG_CONFIG_HOME/wakatime
 set -gx WGETRC $XDG_CONFIG_HOME/wgetrc
 set -gx W3M_DIR $XDG_DATA_HOME/w3m
 set -gx ZSH $XDG_DATA_HOME/oh-my-zsh
+
+# AI Agent
+set -gx CLAUDE_CONFIG_DIR $XDG_CONFIG_HOME/claude
+set -gx CLAUDE_PLUGIN_ROOT $CLAUDE_CONFIG_DIR/plugins
+set -gx CODEX_HOME $XDG_CONFIG_HOME/codex
+set -gx COPILOT_HOME $XDG_CONFIG_HOME/copilot
