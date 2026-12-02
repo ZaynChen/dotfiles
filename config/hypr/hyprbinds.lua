@@ -1,22 +1,22 @@
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
-local dsp        = hl.dsp
-local window     = dsp.window
-local workspace  = dsp.workspace
+local dsp          = hl.dsp
+local window       = dsp.window
+local workspace    = dsp.workspace
 
 -- Set programs that you use
 
-local cmd_prefix = ""
+local launchPrefix = ""
 if os.getenv("UWSM_WAIT_VARNAMES") then
-  cmd_prefix = "uwsm-app "
+  launchPrefix = "uwsm-app "
 end
 
-local terminal    = cmd_prefix .. "alacritty"
-local browser     = cmd_prefix .. "firefox-developer-edition"
-local editor      = cmd_prefix .. "zeditor"
-local fileManager = cmd_prefix .. "pcmanfm"
-local menu        = cmd_prefix .. "sherlock"
+local terminal    = launchPrefix .. "alacritty"
+local browser     = launchPrefix .. "firefox-developer-edition"
+local editor      = launchPrefix .. "zeditor"
+local fileManager = launchPrefix .. "pcmanfm"
+local menu        = launchPrefix .. "sherlock"
 local exit        = 'loginctl terminate-user ""'
 -- local exit        = 'loginctl terminate-session "$XDG_SESSION_ID"'
 local reload      = "ironbar reload"
@@ -123,8 +123,12 @@ hl.bind("XF86AudioRaiseVolume", dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUD
 hl.bind("XF86AudioLowerVolume", dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"), laptopXF86opts)
 hl.bind("XF86AudioMute", dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"), laptopXF86opts)
 hl.bind("XF86AudioMicMute", dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"), laptopXF86opts)
+
+-- Requires brightnessctl
 hl.bind("XF86MonBrightnessUp", dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"), laptopXF86opts)
 hl.bind("XF86MonBrightnessDown", dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"), laptopXF86opts)
+hl.bind("XF86KbdBrightnessUp", dsp.exec_cmd("brightnessctl -d *:kbd_backlight -n0 set 10%+"), laptopXF86opts)
+hl.bind("XF86KbdBrightnessDown", dsp.exec_cmd("brightnessctl -d *:kbd_backlight -n0 set 10%-"), laptopXF86opts)
 
 -- Requires playerctl
 hl.bind("XF86AudioNext", dsp.exec_cmd("playerctl next"), { locked = true })
