@@ -129,6 +129,7 @@ end:
       -  {memory_percent}%
       # - "󰋊 {disk_percent@/: <3.1}%"
   - type: battery
+    show_if: "[ `find /sys/class/power_supply/*/capacity -prune` ]"
     format: "{percentage}%"
     profiles:
       warning:
