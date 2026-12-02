@@ -1,21 +1,21 @@
 :root {
   --black: #000000;
-  --dark1: #1C1C1C;
-  --dark2: #2B2B2B;
-  --gray: #64727D;
-  --gray1: #535D6C;
-  --gray2: #8F8F8F;
-  --light1: #D1D1D1;
-  --light: #FEFEFE;
-  --white: #FFFFFF;
-  --red: #E53935;
-  --yellow: #F1C40F;
-  --blue: #2980B9;
-  --orange: #F0932B;
-  --green: #2ECC71;
-  --violet: #9B59B6;
-  --cyan: #56B6C2;
-  --brown: #964B00;
+  --dark1: #1c1c1c;
+  --dark2: #2b2b2b;
+  --gray: #64727d;
+  --gray1: #535d6c;
+  --gray2: #8f8f8f;
+  --light1: #d1d1d1;
+  --light: #fefefe;
+  --white: #ffffff;
+  --red: #e53935;
+  --yellow: #f1c40f;
+  --blue: #2980b9;
+  --orange: #f0932b;
+  --green: #2ecc71;
+  --violet: #9b59b6;
+  --cyan: #56b6c2;
+  --brown: #964b00;
 
   --blur1: 0.2;
   --blur2: 0.3;
@@ -29,7 +29,7 @@
   --bg-popover: alpha(var(--dark2), var(--blur5));
 
   --fg-normal: var(--light);
-  --fg-visible: #F4511E;
+  --fg-visible: #f4511e;
   --fg-urgent: var(--white);
   --fg-inactive: var(--gray2);
 
@@ -37,13 +37,16 @@
   --bar-bg-border: alpha(var(--gray), var(--blur3));
 
   --volume-bg: var(--yellow);
-  --volume-bg-hover: #A37800;
+  --volume-bg-hover: #a37800;
 
   --tray-menu-bg: var(--bg-popover);
 }
 
 * {
-  font-family: FiraCode Nerd Font Mono, Source Han Sans CN, sans-serif;
+  font-family:
+    FiraCode Nerd Font Mono,
+    Source Han Sans CN,
+    sans-serif;
   font-size: 14px;
   line-height: 0;
 }
@@ -63,7 +66,7 @@
   background-color: var(--bg-normal);
 }
 
-.background>* {
+.background > * {
   background-color: inherit;
 }
 
@@ -85,7 +88,7 @@ slider {
   box-shadow: inset 0 -3px var(--bar-bg-border);
 
   transition-property: background-color;
-  transition-duration: .5s;
+  transition-duration: 0.5s;
 }
 
 /* .power-menu {} */
@@ -169,11 +172,11 @@ slider {
 .workspaces .item .image {}
 */
 
-#start>*:first-child .workspaces {
+#start > *:first-child .workspaces {
   margin-left: 0;
 }
 
-#start>*:last-child .workspaces {
+#start > *:last-child .workspaces {
   margin-right: 0;
 }
 
@@ -243,7 +246,7 @@ slider {
   padding: 0.25em;
 }
 
-.popup-clipboard .item+.item {
+.popup-clipboard .item + .item {
   border-top: 1px solid var(--fg-border);
 }
 
@@ -288,4 +291,10 @@ slider {
 
 .sysinfo .item:nth-child(4) {
   background-color: var(--brown);
+}
+
+.battery {
+  margin-left: 10px;
+  border: 0;
+  border-radius: 0;
 }
