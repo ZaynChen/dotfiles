@@ -180,7 +180,7 @@
     "use_smartcase_find": true,
   },
   "which_key": { "enabled": true },
-  "proxy": "http://127.0.0.1:7893",
+  "proxy": "http://127.0.0.1:7890",
   "agent_servers": {
     "claude-acp": {
       "type": "registry"
