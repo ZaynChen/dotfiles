@@ -20,7 +20,6 @@ git-zsh-completion
 gnome-backgrounds
 gnome-keyring
 grub
-juliaup
 lib32-pipewire
 libyaml
 linux

@@ -14,7 +14,7 @@ github-cli
 hardinfo2
 helvum
 linuxqq
-lyx
+lyx-bin
 rcs
 microsoft-edge-stable-bin
 mihomo-party-bin

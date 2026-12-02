@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 echo "Setup Proxy..."
-export https_proxy=http://127.0.0.1:7893 http_proxy=http://127.0.0.1:7893
+export https_proxy=http://127.0.0.1:7890 http_proxy=http://127.0.0.1:7890
 echo https_proxy=$https_proxy
 echo http_proxy=$http_proxy
 echo

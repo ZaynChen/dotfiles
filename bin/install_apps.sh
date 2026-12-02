@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
-paru -S --needed - < ./pkgs_cli.txt
-paru -S --needed - < ./pkgs_gui.txt
+paru -S --needed - < ./pkgs/cli.txt
+paru -S --needed - < ./pkgs/gui.txt
 
 # # video editor
 # paru -S kdenlive --noconfirm --needed
