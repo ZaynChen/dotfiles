@@ -2,6 +2,7 @@
 
 paru -S --needed - < ./pkgs/cli.txt
 paru -S --needed - < ./pkgs/gui.txt
+paru -S --needed - < ./pkgs/aur.txt
 
 # # video editor
 # paru -S kdenlive --noconfirm --needed

@@ -4,7 +4,6 @@ adobe-source-han-serif-cn-fonts
 otf-firamono-nerd
 ttf-firacode-nerd
 ttf-jetbrains-mono-nerd
-ttf-juliamono
 ttf-liberation
 wqy-zenhei
 font-manager

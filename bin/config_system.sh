@@ -15,3 +15,6 @@ xdg-user-dirs-update
 paru -S juliaup --noconfirm --needed
 juliaup add release
 julia -e 'using Pkg; Pkg.add("LanguageServer")'
+
+paru -S rustup --noconfirm --needed
+rustup install stable nightly

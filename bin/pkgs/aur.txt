@@ -1,0 +1,16 @@
+docker-desktop
+gitkraken
+juliaup
+linuxqq
+lyx-bin
+microsoft-edge-stable-bin
+mihomo-party-bin
+netease-cloud-music-web-player
+servo-bin
+sherlock-launcher-bin
+slack-desktop-wayland
+termius
+ttf-juliamono
+visual-studio-code-bin
+wechat-bin
+zig-bin

@@ -52,5 +52,4 @@ xdg-desktop-portal-gtk
 xf86-video-intel
 xorg-fonts-misc
 ydotool
-zig-bin
 zsh
