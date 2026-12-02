@@ -3,17 +3,19 @@
 config/autostart
 config/betterlockscreen
 config/bottom
+config/cagent
+config/[c|C]achy[os|OS]*
 config/cef_user_data
 config/citra*
 config/clash*
 config/Code*
 config/claude
 config/**/copilot*
-config/cagent
 config/dconf
 config/[d|D]ocker*
 config/Electron
 config/fcitx*
+config/fish/fish_variables
 config/fontconfig
 config/font-manager
 config/gdb
@@ -37,6 +39,7 @@ config/lnav
 config/LyX
 config/microsoft-edge*
 config/mihomo-party
+config/mozilla
 config/netease-cloud-music*
 config/nitrogen
 config/octopi
@@ -46,6 +49,7 @@ config/peazip
 config/pulse
 config/QQ
 config/servo
+config/shelly
 config/Slack
 config/subversion
 config/systemd/*/*.wants
@@ -58,6 +62,7 @@ config/zsh/.zcompdump*
 config/zsh/tmux*
 config/zsh/.zsh_sessions
 
+config/partitionmanagerrc
 config/mimeapps.list
 config/user-dirs*
 config/QtProject.conf
