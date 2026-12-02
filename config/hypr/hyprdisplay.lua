@@ -121,7 +121,7 @@ hl.config({
     natural_scroll = true,
 
     touchpad       = {
-      natural_scroll = false,
+      natural_scroll = true,
     },
   },
 })
