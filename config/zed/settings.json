@@ -183,7 +183,7 @@
   "proxy": "http://127.0.0.1:7890",
   "agent_servers": {
     "claude-acp": {
-      "type": "registry"
+      "type": "registry",
     },
     "github-copilot-cli": {
       "type": "registry",
