@@ -44,6 +44,7 @@ config/netease-cloud-music*
 config/nitrogen
 config/octopi
 config/obs*
+config/pavucontrol.ini
 config/pcmanfm
 config/peazip
 config/pulse
