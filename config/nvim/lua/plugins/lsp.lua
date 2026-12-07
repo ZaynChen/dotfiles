@@ -3,9 +3,9 @@ return {
   event = { "BufReadPost", "BufNewFile" },
   opts = {
     ensure_installed = {
-      "cmake", "hyprls", "yamlls", "tombi", "mesonlsp", "termux_language_server",
+      "neocmake", "hyprls", "yamlls", "tombi", "mesonlsp", "termux_language_server",
       -- language
-      "asm_lsp", "bashls", "clangd", "lua_ls", "zls",
+      "bashls", "clangd", "lua_ls", "zls",
       -- python
       "ruff", "ty",
       -- web
