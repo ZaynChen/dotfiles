@@ -2,7 +2,10 @@
 
 paru -S nftables network-manager-applet greetd --noconfirm --needed
 systemctl enable nftables NetworkManager greetd
-systemctl --user enable ironbar hyprpolkitagent
+systemctl disable NetworkManager-wait-online
+paru -S ironbar hyprpolkitagent hyprpaper --noconfirm --needed
+systemctl --user enable ironbar hyprpolkitagent hyprpaper
+hwclock --systohc
 timedatectl set-ntp true
 
 LANG=en_US.UTF-8

@@ -17,6 +17,7 @@ obs-studio
 octopi
 pcmanfm
 gvfs
+xarchiver
 peazip
 qtpass
 seahorse
