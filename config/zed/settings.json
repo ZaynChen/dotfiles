@@ -49,6 +49,11 @@
   "collaboration_panel": { "dock": "left" },
   "git_panel": { "tree_view": true },
   "agent": {
+    "commit_message_instructions": "Use the Conventional Commits format: <type>(<scope>): <description>.",
+    "commit_message_model": {
+      "provider": "GLM",
+      "model": "glm-5.3",
+    },
     "default_model": {
       "provider": "GLM",
       "model": "glm-5.3",
